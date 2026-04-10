@@ -1,7 +1,7 @@
 """
 ============================================================
   E-Commerce Customer Behavior: Statistical Analysis
-  Portfolio Project | Author: Akmal Toshqo'ziyev
+  Portfolio Project | Author: Akmal Raxmatov
   GitHub: github.com/thed700
 ============================================================
 """
@@ -260,7 +260,7 @@ fig.text(0.06, 0.01,
          "④ CLT: Validate sample-based estimates",
          fontsize=7.5, color='#6E7681', fontfamily='monospace')
 
-plt.savefig('/mnt/user-data/outputs/ecommerce_stats_dashboard.png',
+plt.savefig('ecommerce_stats_dashboard.png',
             dpi=150, bbox_inches='tight', facecolor=BG_DARK)
 print("✅ Dashboard saved → ecommerce_stats_dashboard.png")
 plt.close()
