@@ -132,7 +132,7 @@ The script will:
 
 ## 👤 Author
 
-**Akmal Toshqo'ziyev**
+**Akmal Raxmatov**
 - GitHub: [@thed700](https://github.com/thed700)
 - Focus: Data Analytics · Economic Analysis · Statistical Modeling
 
